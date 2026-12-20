@@ -1,95 +1,100 @@
+
 # ReguTrace – IVD Regulatory Submission & Evidence Management Workbench
 
-**Portfolio project | Version 1.0**
+**A Python and Streamlit-based portfolio project for medical device and IVD regulatory submission planning.**
 
-ReguTrace is a Python + Streamlit prototype that helps a regulatory team organise a medical-device / IVD submission evidence matrix. It tracks requirements, applicability, evidence references, document versions, owners, review status, priority, target dates and source references. It generates an Excel evidence report and a CSV backup.
+ReguTrace is an educational prototype designed to help organise regulatory submission requirements and their supporting evidence in a structured, traceable workspace.
 
-## Important scope and limitations
+A medical device or IVD submission can involve multiple documents, evidence references, document versions, responsible departments and review activities. Tracking these items manually can make it difficult to identify missing information, follow up with owners and maintain submission readiness records.
 
-- Educational portfolio prototype, not a regulatory compliance tool.
-- The starter matrix is illustrative. It is **not** an official or complete CDSCO checklist.
-- Requirements vary by device, risk class, application route, intended purpose and current regulatory instructions.
-- Verify every row against the latest applicable rules, official checklist and competent-authority instructions.
-- The readiness/progress indicator is based only on statuses entered by the user. It is not a legal completeness score or prediction of approval.
-- The app does not inspect evidence file contents. It records references to evidence; this is intentionally different from a document keyword scanner.
+ReguTrace addresses this organisational challenge by bringing requirement tracking, evidence references, ownership, review status and follow-up information into one matrix.
+
+## Project objectives
+
+- Organise IVD regulatory submission requirements.
+- Link each requirement to its supporting evidence reference.
+- Track document versions and responsible owners.
+- Monitor review status, priority and target dates.
+- Identify open items that require follow-up.
+- Export project records for documentation and further review.
+
+## Key features
+
+### 1. Submission project details
+Capture basic project information, including product name, device type, target market, application route and project ownership.
+
+### 2. Requirement-to-evidence traceability
+Maintain a structured matrix covering administrative information, product details, intended purpose, classification, manufacturing information, quality-system evidence, technical documentation, performance evidence, labelling, risk management and regulatory certificates.
+
+### 3. Evidence ownership and version tracking
+Record evidence references, document versions, responsible teams, review status, priority and target dates.
+
+### 4. Open-item monitoring
+Identify requirements that are awaiting evidence, review or further action.
+
+### 5. Data import and export
+Load a previously saved CSV matrix and export project records through CSV and Excel reports.
+
+## How the workflow works
+
+1. Enter the project and device information.
+2. Select the illustrative IVD evidence matrix or import a saved matrix.
+3. Review the requirements and confirm their applicability against the correct regulatory route.
+4. Enter evidence references, versions, owners and review information.
+5. Identify open items and assign follow-up actions.
+6. Export the Excel evidence report and CSV backup.
+
+## Technology stack
+
+- Python
+- Streamlit
+- Pandas
+- OpenPyXL
+
+## Regulatory relevance
+
+The project demonstrates practical concepts relevant to medical device and IVD regulatory operations:
+
+- Regulatory submission planning
+- Requirement-to-evidence traceability
+- Technical documentation organisation
+- Document version control
+- Cross-functional ownership
+- Review and follow-up tracking
+- Submission record management
+
+The prototype uses illustrative IVD requirements and references Indian regulatory information sources for learning purposes.
+
+## Project screenshots
+
+Screenshots of the application interface, evidence matrix, project summary and exported report are included in this repository.
+
+## Live application
+
+**ReguTrace:** https://regutrace-ivd-submission-evidence-workbench-iknweyme8xyvnk9kzv.streamlit.app/
+## Project repository
+
+**GitHub:** https://github.com/batoolhusain07/ReguTrace-IVD-Submission-Evidence-Workbench
+
+## Scope and limitations
+
+ReguTrace is an educational portfolio prototype. It is not an official CDSCO checklist, regulatory compliance assessment system or submission approval prediction tool.
+
+- The starter matrix is illustrative and is not a complete official regulatory checklist.
+- Regulatory applicability must be confirmed for the specific device, risk class, application route and target market.
+- The tool tracks evidence references entered by users; it does not independently verify the contents or validity of evidence documents.
+- Progress indicators reflect information entered into the application. They do not represent legal completeness or regulatory approval likelihood.
+- All requirements must be verified against the latest applicable official regulations, guidance and competent-authority instructions.
 - Do not enter confidential company, commercially sensitive or patient information.
-- Streamlit session data can reset. Download the CSV backup and import it to continue later.
 
-## Files
+## Author
 
-- `app.py` – main Streamlit application.
-- `requirements.txt` – Python package versions.
-- `templates/starter_requirements.csv` – editable example requirement matrix.
-- `sample_project_notes.md` – example workflow and training scenario.
+**Batool Husain**
 
-## Run locally
+Bioengineering graduate | Postgraduate Diploma in Regulatory Affairs (Medical Devices)
 
-1. Install Python 3.12.
-2. Extract the ZIP folder.
-3. Open Terminal (Mac) or Command Prompt (Windows).
-4. Change directory into `ReguTrace_Portfolio_Project`.
-5. Create a virtual environment:
+Interested in Medical Device Regulatory Affairs, Quality Assurance and regulatory technology.
 
-   ```bash
-   python3.12 -m venv .venv
-   ```
+---
 
-6. Activate it:
-
-   **Mac:** `source .venv/bin/activate`
-
-   **Windows:** `.venv\Scripts\activate`
-
-7. Install packages:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-8. Start the application:
-
-   ```bash
-   streamlit run app.py
-   ```
-
-9. If the browser does not open automatically, visit the local URL printed in Terminal, usually `http://localhost:8501`.
-
-## Publish using GitHub + Streamlit Community Cloud
-
-1. Create a new **public** GitHub repository named `ReguTrace-IVD-Submission-Evidence-Workbench`.
-2. Upload `app.py`, `requirements.txt`, `README.md`, the `templates` folder and `sample_project_notes.md`.
-3. Open https://share.streamlit.io/ and sign in with GitHub.
-4. Choose **Create app** / **Deploy an app**.
-5. Select the ReguTrace repository, branch `main`, and main file path `app.py`.
-6. In app settings, select Python 3.12 if available.
-7. Deploy and wait for the app to start.
-8. Test the demo and download both Excel and CSV outputs.
-
-## Suggested demo workflow
-
-1. Keep the default project details or change the example product name.
-2. Review all 12 illustrative starter rows.
-3. For a demo only, set a few rows to `Evidence identified`, `Under review`, or `Approved`.
-4. Add fictional evidence references such as `DMF-001 Rev 02` or `IFU-001 Rev 01`.
-5. Assign fictional owners such as `RA Associate` or `QA Reviewer`.
-6. Observe the open-items table and evidence tracking indicator.
-7. Download the Excel report and CSV backup.
-8. Import the CSV backup to demonstrate continuity.
-
-## Resume wording (after testing)
-
-**ReguTrace – IVD Regulatory Submission & Evidence Management Workbench**
-- Built a Python-based Streamlit application to organise IVD regulatory submission requirements and map each requirement to evidence references, document versions, owners, applicability and review status.
-- Implemented an editable traceability matrix, open-item tracking and Excel/CSV reporting to support submission coordination and evidence follow-up.
-- Added source-reference fields and human-verification safeguards; the prototype does not determine regulatory compliance or replace current official checklists.
-
-Only claim features that you have personally tested.
-
-## Official source starting points
-
-- CDSCO In Vitro Diagnostics: https://www.cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/InVitro-Diagnostics/
-- CDSCO Medical Device & Diagnostics: https://www.cdsco.gov.in/opencms/opencms/en/Medical-Device-Diagnostics/Medical-Device-Diagnostics/
-- NSWS: https://www.nsws.gov.in/
-- CDSCO Online System for Medical Devices: https://cdscomdonline.gov.in/
-
-Always confirm the latest version, status and applicability of official documents before using them in real regulatory work.
+*Developed as an independent educational portfolio project to demonstrate the application of Python-based tools to medical device and IVD regulatory documentation workflows.*
