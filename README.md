@@ -67,7 +67,36 @@ The prototype uses illustrative IVD requirements and references Indian regulator
 
 ## Project screenshots
 
-Screenshots of the application interface, evidence matrix, project summary and exported report are included in this repository.
+
+## Project screenshots
+
+### 1. ReguTrace application homepage
+
+The homepage introduces the purpose of the tool, its scope and the submission project details.
+
+![ReguTrace Homepage](01-ReguTrace-Homepage.png)
+
+### 2. Requirement-to-evidence traceability matrix
+
+The matrix helps users organise IVD submission requirements, evidence references, document versions, responsible owners and review information.
+
+![Evidence Matrix - Requirements](02-Evidence-Matrix%201.png)
+
+![Evidence Matrix - Additional View](02-Evidence-Matrix%202.png)
+
+### 3. Submission evidence status and follow-up
+
+This section summarises tracked requirements, evidence status and items requiring further attention.
+
+![Submission Evidence Status](03-Project-Summary-Open-Items.png)
+
+### 4. Exported Excel evidence report
+
+The application generates an Excel report to support record-keeping and further review of submission evidence.
+
+![Excel Evidence Report](04-Excel-Evidence-Report.png)
+
+
 
 ## Live application
 
