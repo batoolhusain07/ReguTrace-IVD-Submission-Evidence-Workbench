@@ -1,0 +1,13 @@
+Requirement ID,Workstream,Requirement / evidence to track,Applicability,Evidence reference / file name,Evidence version,Evidence owner,Review status,Priority,Target date,Source / regulatory reference,Reviewer notes
+IVD-01,Administrative,Application route and applicable application form confirmed,To be confirmed,,,,Not started,High,,Verify against current CDSCO route/checklist,
+IVD-02,Product information,Product name model/catalogue details and device description compiled,To be confirmed,,,,Not started,High,,Verify against current applicable checklist,
+IVD-03,Intended purpose,Intended use target user specimen type and testing purpose documented,To be confirmed,,,,Not started,High,,Verify against current applicable checklist,
+IVD-04,Classification,IVD risk classification and rationale documented,To be confirmed,,,,Not started,High,,MDR 2017 First Schedule Part II; verify current classification,
+IVD-05,Manufacturing / sites,Manufacturing site details and relevant site documentation identified,To be confirmed,,,,Not started,Medium,,Verify route-specific Fourth Schedule/checklist,
+IVD-06,Quality system,Applicable QMS certificate or quality-system evidence identified,To be confirmed,,,,Not started,High,,Verify applicability and current checklist,
+IVD-07,Technical documentation,Device Master File or other applicable technical dossier evidence identified,To be confirmed,,,,Not started,High,,Verify device type and route-specific checklist,
+IVD-08,Performance evidence,"Analytical and, where applicable, clinical performance evidence identified",To be confirmed,,,,Not started,High,,Verify device type intended use and applicable guidance,
+IVD-09,Labelling / IFU,Proposed labels and instructions for use identified for review,To be confirmed,,,,Not started,Medium,,Verify current applicable labelling requirements,
+IVD-10,Risk management,Risk management documentation and relevant risk controls identified,To be confirmed,,,,Not started,Medium,,Verify applicable standards and checklist,
+IVD-11,Regulatory certificates,Applicable licences approvals or certificates collected and validity checked,To be confirmed,,,,Not started,Medium,,Verify route country of origin and current checklist,
+IVD-12,Submission quality check,Evidence references versions owners and review status checked before submission,To be confirmed,,,,Not started,High,,Internal project-control step; not a standalone legal requirement,
